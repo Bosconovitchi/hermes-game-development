@@ -1,0 +1,8 @@
+id,category,level_or_key,base_value,growth_rate,formula,unit,min_value,max_value,notes
+STAT_STR,attribute,1,100,0.08,"base*(1+rate)^(level-1)",point,0,9999,"指数成长示例：Lv20≈431.6（已验算）"
+STAT_STR,attribute,10,199.9,0.08,"base*(1+rate)^(level-1)",point,0,9999,"验算行，非独立参数"
+STAT_STR,attribute,20,431.6,0.08,"base*(1+rate)^(level-1)",point,0,9999,"验算行，非独立参数"
+DAMAGE_BASIC,skill,1,1.00,0.0,"attack*coefficient*crit_expect",multiplier,0,10,"技能系数；暴击期望=暴击率*倍率+(1-暴击率)"
+DROP_CHEST,drop,1,0.05,0.0,"P>=1=1-(1-p)^n",probability,0,1,"单次掉落率；10次至少一次≈40.13%（已验算）"
+ECON_GOLD_INCOME,economy,1,120,0.0,"stock += income - spend",gold/day,0,9999,"产出示例；与消耗对比看通胀"
+ECON_GOLD_SPEND,economy,1,80,0.0,"stock += income - spend",gold/day,0,9999,"消耗示例；产120/消80则10天库存100->500"
