@@ -1,0 +1,8 @@
+id,parameter,value,unit,min_value,max_value,notes
+JUMP_VELOCITY,jump,520,px/s,200,900,"跳跃初速度；与 GRAVITY 配合定跳高"
+GRAVITY,gravity,1400,px/s^2,400,3000,"重力加速度"
+COYOTE_TIME,feel,0.1,s,0,0.25,"边缘缓冲时间（秒）"
+MOVE_SPEED,move,220,px/s,80,400,"水平移动速度"
+PATROL_SPEED,guard,1.5,cell/s,0.5,4,"守卫巡逻速度（demo 中为每 2 步一格的网格近似）"
+PATROL_RANGE,guard,3,cell,1,6,"守卫巡逻范围（格）"
+CORE_TARGET,objective,3,count,1,10,"集齐光核数后出口开启"
